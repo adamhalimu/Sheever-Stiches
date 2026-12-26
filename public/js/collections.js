@@ -15,7 +15,7 @@ const products = [
     },
 
     {
-        id: "Obsidian-Black Single-Breasted Wool Blazer & Tailored Suiting",
+        id: "tailored-trousers",
         name: "Obsidian-Black Single-Breasted Wool Blazer & Tailored Suiting",
         category: "tailoring",
         categoryName: "Tailoring",
@@ -35,7 +35,7 @@ const products = [
     },
 
     {
-        id: "Ivory Silk-Poplin Shirt & Taupe Pleated Wide-Leg Trousers",
+        id: "tailored-trousers",
         name: "Ivory Silk-Poplin Shirt & Taupe Pleated Wide-Leg Trousers",
         category: "tailoring",
         categoryName: "Tailoring",

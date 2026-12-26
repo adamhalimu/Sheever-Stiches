@@ -25,14 +25,25 @@ const products = [
     },
 
     {
-        id: "silk-evening-set",
-        name: "Silk Evening Set",
+         id: "silk-evening-set",
+        name: "The Céleste Hand-Beaded Organza Gown",
         category: "evening",
         categoryName: "Evening",
         price: 110000,
         imageClass: "product-image-evening",
-        image: "images/grey-dress.jpeg"
+        image: "images/The-Céleste-Hand-Beaded-Organza-Gown.jpg"
     },
+   {
+        id: "valencia-gown",
+        name: "The Valencia Draped Velvet Evening Gown",
+        category: "evening",
+        categoryName: "Evening",
+        price: 160000,
+        imageClass: "product-image-evening",
+        image: "images/The-Valencia-Draped-Velvet-Evening-Gown.jpg"
+    },
+
+   
 
     {
         id: "tailored-trousers",

@@ -170,13 +170,13 @@ const catalogProducts = [
 
    {
         id: "tailored-trousers",
-        name: "Tailored Trousers",
+        name: "The Savoy & Mayfair Tailored Set",
         category: "Tailoring",
         price: 75000,
         description:
             "Effortless authority in two timeless pieces. The Savoy Shirt—spun from a fluid mulberry silk and crisp cotton-poplin blend—is tucked cleanly into the floor-skimming Mayfair Trousers, cut from breathable taupe suiting wool with deep double front pleats and sharp pressed creases.",
         details:
-            "A versatile tailored essential with a refined silhouette and considered proportions.",
+            "The Savoy & Mayfair Tailored Set pairs a luminous ivory silk-poplin button-down shirt with high-waisted taupe pleated wide-leg trousers for understated, all-day executive elegance.",
         sizes: ["XS", "S", "M", "L", "XL"],
         imageClass: "product-image-trousers",
         image: "images/Ivory-Silk-Poplin-Shirt-&-Taupe-Pleated-Wide-Leg-Trousers.jpg"

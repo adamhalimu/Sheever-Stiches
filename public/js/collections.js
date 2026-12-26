@@ -15,8 +15,8 @@ const products = [
     },
 
     {
-        id: "tailored-trousers",
-        name: "Obsidian-Black Single-Breasted Wool Blazer & Tailored Suiting",
+        id: "classic-blazer",
+        name: "The Atelier Obsidian Suit",
         category: "tailoring",
         categoryName: "Tailoring",
         price: 95000,
@@ -36,7 +36,7 @@ const products = [
 
     {
         id: "tailored-trousers",
-        name: "Ivory Silk-Poplin Shirt & Taupe Pleated Wide-Leg Trousers",
+        name: "The Savoy & Mayfair Tailored Set",
         category: "tailoring",
         categoryName: "Tailoring",
         price: 75000,

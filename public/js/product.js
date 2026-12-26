@@ -128,21 +128,33 @@ renderFeaturedProducts();
 
 const catalogProducts = [
     {
-        id: "signature-dress",
-        name: "Signature Dress",
+        id: "sheever-corset-midi-layered-modest-ensemble",
+        name: "The Sheever Corset Midi Layered Modest Ensemble",
         category: "Dresses",
-        price: 85000,
+        price: 135000,
         description:
             "A refined silhouette designed with timeless elegance and effortless movement.",
         details:
             "Designed with a refined silhouette and considered proportions for a timeless finish.",
         sizes: ["XS", "S", "M", "L", "XL"],
         imageClass: "product-image-dress",
-        image: "images/grey-dress.jpeg"
+        image: "images/The-Sheever-Corset-Midi-Layered-Modest-Ensemble.jpg"
+    },
+     {
+        id: "sheever-bronze-jacquard-kimono-set",
+        name: "The Sheever Bronze Jacquard Kimono Set",
+        category: "Dresses",
+        price: 150000,
+        description:
+            "Sun-drenched Afro-luxury designed for effortless movement. The Sheever Bronze Jacquard Kimono Set layers a floor-grazing bronze-gold woven silk-jacquard open kimono with wide draped sleeves over a luminous ivory silk-satin maxi slip dress.",
+        details:
+            "Two-piece resort set featuring a tonal botanical-weave bronze silk-jacquard kimono robe and a bias-cut ivory satin maxi slip.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        imageClass: "product-image-dress",
+        image: "images/The-Sheever-Bronze-Jacquard-Kimono-Set.jpg"
     },
 
     {
-       
         id: "classic-blazer",
         name: "The Atelier Obsidian Suit",
         category: "Tailoring",
@@ -154,21 +166,6 @@ const catalogProducts = [
         sizes: ["XS", "S", "M", "L", "XL"],
         imageClass: "product-image-blazer",
         image: "images/Obsidian-Black-Single-Breasted-Wool-Blazer-&-Tailored-Suiting.jpg"
-    },
-
-    {
-        
-        id: "silk-evening-set",
-        name: "The Céleste Hand-Beaded Organza Gown",
-        category: "Evening",
-        price: 110000,
-        description:
-            "Crafted for grand evening entrances, the Céleste Couture Gown features a sheer boat-neck illusion yoke and sculpted bodice adorned with tonal midnight crystals and delicate glass beadwork. At the waist, the hand-embellished motifs dissolve into knife-pleated silk organza that catches the light with every step.",
-        details:
-            "The Céleste Gown unites an intricately hand-beaded illusion-mesh bodice with a fluid, floor-sweeping pleated silk-organza skirt for unforgettable black-tie presence.",
-        sizes: ["XS", "S", "M", "L", "XL"],
-        imageClass: "product-image-evening",
-        image: "images/The-Céleste-Hand-Beaded-Organza-Gown.jpg"
     },
      {
         id: "valencia-gown",
@@ -184,20 +181,77 @@ const catalogProducts = [
         image: "images/The-Valencia-Draped-Velvet-Evening-Gown.jpg"
     },
 
+    {
+        id: "silk-evening-set",
+        name: "The Céleste Hand-Beaded Organza Gown",
+        category: "Evening",
+        price: 120000,
+        description:
+            "Crafted for grand evening entrances, the Céleste Couture Gown features a sheer boat-neck illusion yoke and sculpted bodice adorned with tonal midnight crystals and delicate glass beadwork. At the waist, the hand-embellished motifs dissolve into knife-pleated silk organza that catches the light with every step.",
+        details:
+            "The Céleste Gown unites an intricately hand-beaded illusion-mesh bodice with a fluid, floor-sweeping pleated silk-organza skirt for unforgettable black-tie presence.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        imageClass: "product-image-evening",
+        image: "images/The-Céleste-Hand-Beaded-Organza-Gown.jpg"
+    },
 
-   {
+    {
         id: "tailored-trousers",
-        name: "The Savoy & Mayfair Tailored Set",
+        name: "Ivory Silk-Poplin Shirt & Taupe Pleated Wide-Leg Trousers",
         category: "Tailoring",
         price: 75000,
         description:
             "Effortless authority in two timeless pieces. The Savoy Shirt—spun from a fluid mulberry silk and crisp cotton-poplin blend—is tucked cleanly into the floor-skimming Mayfair Trousers, cut from breathable taupe suiting wool with deep double front pleats and sharp pressed creases.",
         details:
-            "The Savoy & Mayfair Tailored Set pairs a luminous ivory silk-poplin button-down shirt with high-waisted taupe pleated wide-leg trousers for understated, all-day executive elegance.",
+            "A versatile tailored essential with a refined silhouette and considered proportions.",
         sizes: ["XS", "S", "M", "L", "XL"],
         imageClass: "product-image-trousers",
         image: "images/Ivory-Silk-Poplin-Shirt-&-Taupe-Pleated-Wide-Leg-Trousers.jpg"
-    }
+    },
+    // 1. Emerald Silk-Charmeuse Gown
+    {
+        id: "sheever-emerald-bias-gown",
+        name: "The Sheever Emerald Bias Gown",
+        category: "Evening",
+        price: 175000,
+        description:
+            "Liquid-smooth and effortlessly luminous, the Sheever Emerald Bias Gown is cut from heavy emerald-jade silk charmeuse to skim the silhouette with fluid grace. Delicate spaghetti straps suspend a softly draped cowl neckline that transitions into a floor-sweeping trumpet hem.",
+        details:
+            "Spun from 100% heavyweight emerald silk charmeuse, featuring a bias-cut column silhouette, draped cowl neckline, and subtle puddle train.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        imageClass: "product-image-evening",
+        image: "images/The-Sheever-Emerald-Bias-Gown.jpg"
+    },
+
+    // 2. Champagne Silk-Duchesse Corset Midi Dress
+    {
+        id: "sheever-corset-midi",
+        name: "The Sheever  Corset Midi",
+        category: "Dresses",
+        price: 115000,
+        description:
+            "Architectural corsetry meets classic daytime romance. Sculpted from luminous champagne-sand silk-duchesse satin, the Sheever Duchesse Corset Midi features internal boning, a sweetheart bustier neckline, and wide structured straps flowing into a crisp box-pleated A-line skirt.",
+        details:
+            "Crafted from heavyweight champagne silk-duchesse satin with a boned sweetheart bodice, concealed back zip, and full box-pleated midi skirt.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        imageClass: "product-image-dresses",
+        image: "images/The-Sheever-Duchesse-Corset-Midi.jpg"
+    },
+
+    // 3. Obsidian & Gold Embroidered Abaya (Editorial Lookbook View)
+    {
+        id: "sheever-gilded-crepe-abaya",
+        name: "The Sheever Gilded Crepe Abaya",
+        category: "Evening",
+        price: 185000,
+        description:
+            "Regal modesty elevated by couture craftsmanship. Cut from fluid obsidian-black matte Japanese crepe, the Sheever Gilded Crepe Abaya is framed along the open lapels and wide cuffs with intricate antique-gold geometric embroidery and paired with a matching black silk inner slip.",
+        details:
+            "Two-piece ensemble in breathable matte Japanese crepe with metallic antique-gold geometric border embroidery and a fluid satin-finish inner slip.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        imageClass: "product-image-evening",
+        image: "images/The-Sheever-Gilded-Crepe-Abaya.jpg"
+    },
 ];
 
 

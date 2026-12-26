@@ -33,20 +33,13 @@ const featuredProducts = [
 
     {
         id: "tailored-trousers",
-        name: "Obsidian Black Single Breasted Wool Blazer & Tailored Suiting",
-        category: "Tailoring",
-        price: 95000,
-        imageClass: "product-image-trousers",
-        image: "images/Obsidian-Black Single-Breasted-Wool-Blazer-&-Tailored-Suiting.jpg"
-    }
-    {
-        id: "tailored-trousers",
-        name: "Ivory Silk-Poplin Shirt & Taupe Pleated Wide-Leg Trousers",
+        name: "Tailored Trousers",
         category: "Tailoring",
         price: 75000,
         imageClass: "product-image-trousers",
-        image: "images/Ivory-Silk-Poplin-Shirt-&-Taupe-Pleated-Wide-Leg-Trousers.jpg"
+        image: "images/grey-dress.jpeg"
     }
+    
 ];
 
 /* =========================================
@@ -175,18 +168,18 @@ const catalogProducts = [
         image: "images/grey-dress.jpeg"
     },
 
-    {
+   {
         id: "tailored-trousers",
-        name: "Ivory Silk-Poplin Shirt & Taupe Pleated Wide-Leg Trousers",
+        name: "Tailored Trousers",
         category: "Tailoring",
         price: 75000,
         description:
-            "Precisely tailored trousers designed to bring structure and ease to your wardrobe.",
-        details:
             "Effortless authority in two timeless pieces. The Savoy Shirt—spun from a fluid mulberry silk and crisp cotton-poplin blend—is tucked cleanly into the floor-skimming Mayfair Trousers, cut from breathable taupe suiting wool with deep double front pleats and sharp pressed creases.",
+        details:
+            "A versatile tailored essential with a refined silhouette and considered proportions.",
         sizes: ["XS", "S", "M", "L", "XL"],
         imageClass: "product-image-trousers",
-        image: "images/Ivory-Silk-Poplin-Shirt-&-Taupe-Pleated-Wide-Leg-Trousers.jpg"
+        image: "images/Ivory-Silk-Poplin-Shirt-&-Taupe Pleated-Wide-Leg-Trousers.jpg"
     }
 ];
 

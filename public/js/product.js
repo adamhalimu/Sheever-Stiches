@@ -30,6 +30,7 @@ const featuredProducts = [
         imageClass: "product-image-evening",
         image: "images/grey-dress.jpeg"
     },
+  
 
     {
         id: "tailored-trousers",
@@ -169,6 +170,20 @@ const catalogProducts = [
         imageClass: "product-image-evening",
         image: "images/The-Céleste-Hand-Beaded-Organza-Gown.jpg"
     },
+     {
+        id: "valencia-gown",
+        name: "The Valencia Draped Velvet Evening Gown",
+        category: "Evening",
+        price: 160000,
+        description:
+            "Rich, architectural, and effortlessly sensual, the Valencia Evening Gown pairs a folded satin-sheen crossover Bardot collar with a waist-defining silk-velvet silhouette. Softly gathered hip draping cascades into a floor-pooling hem accented by a clean side slit for graceful movement.",
+        details:
+            "Cut from plush wine-burgundy silk-velvet, the Valencia Gown features a sculpted off-the-shoulder crossover neckline and a fluid column skirt with an alluring thigh-high slit.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        imageClass: "product-image-evening",
+        image: "images/The-Valencia-Draped-Velvet-Evening-Gown.jpg"
+    },
+
 
    {
         id: "tailored-trousers",

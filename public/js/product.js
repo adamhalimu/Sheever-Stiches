@@ -141,17 +141,18 @@ const catalogProducts = [
     },
 
     {
+       
         id: "classic-blazer",
-        name: "Classic Blazer",
+        name: "The Atelier Obsidian Suit",
         category: "Tailoring",
         price: 95000,
         description:
-            "A structured essential designed to bring effortless refinement to every look.",
+            "Sharp architectural tailoring softened by a fluid, feminine line. Cut from matte obsidian virgin wool-crepe, the Atelier Blazer features elongated notch lapels, structured shoulders, and a signature antique brushed-brass button at the waist. Pair it with the matching straight-leg pressed trousers for commanding boardroom presence or drape it over evening silk.",
         details:
-            "A considered tailored piece with clean lines and a timeless silhouette.",
+            "Single-breasted front with antique brushed-brass hardware and matching cuff buttons,Fully lined with a fluid viscose blend for comfort and ease of movement.",
         sizes: ["XS", "S", "M", "L", "XL"],
         imageClass: "product-image-blazer",
-        image: "images/grey-dress.jpeg"
+        image: "images/Obsidian-Black-Single-Breasted-Wool-Blazer-&-Tailored-Suiting.jpg"
     },
 
     {

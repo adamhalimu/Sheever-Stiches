@@ -156,17 +156,18 @@ const catalogProducts = [
     },
 
     {
+        
         id: "silk-evening-set",
-        name: "Silk Evening Set",
+        name: "The Céleste Hand-Beaded Organza Gown",
         category: "Evening",
         price: 110000,
         description:
-            "An elegant evening silhouette designed for refined occasions and effortless confidence.",
+            "Crafted for grand evening entrances, the Céleste Couture Gown features a sheer boat-neck illusion yoke and sculpted bodice adorned with tonal midnight crystals and delicate glass beadwork. At the waist, the hand-embellished motifs dissolve into knife-pleated silk organza that catches the light with every step.",
         details:
-            "A sophisticated two-piece silhouette designed with fluid movement and evening elegance.",
+            "The Céleste Gown unites an intricately hand-beaded illusion-mesh bodice with a fluid, floor-sweeping pleated silk-organza skirt for unforgettable black-tie presence.",
         sizes: ["XS", "S", "M", "L", "XL"],
         imageClass: "product-image-evening",
-        image: "images/grey-dress.jpeg"
+        image: "images/The-Céleste-Hand-Beaded-Organza-Gown.jpg"
     },
 
    {

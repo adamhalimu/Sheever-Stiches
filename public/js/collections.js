@@ -21,7 +21,7 @@ const products = [
         categoryName: "Tailoring",
         price: 95000,
         imageClass: "product-image-blazer",
-        image: "images/Obsidian-Black Single-Breasted Wool Blazer & Tailored Suiting.jpg"
+        image: "images/Obsidian-Black-Single-Breasted-Wool-Blazer-&-Tailored-Suiting.jpg"
     },
 
     {
@@ -41,7 +41,7 @@ const products = [
         categoryName: "Tailoring",
         price: 75000,
         imageClass: "product-image-trousers",
-        image: "images/Ivory Silk-Poplin Shirt & Taupe Pleated Wide-Leg Trousers.jpg"
+        image: "images/Ivory-Silk-Poplin-Shirt-&-Taupe-Pleated-Wide-Leg-Trousers.jpg"
     }
 
 ];

@@ -5,13 +5,13 @@
 const products = [
 
     {
-        id: "signature-dress",
-        name: "Signature Dress",
+        id: "sheever-corset-midi-layered-modest-ensemble",
+        name: "The Sheever Corset Midi Layered Modest Ensemble",
         category: "dresses",
         categoryName: "Dresses",
-        price: 85000,
+        price: 135000,
         imageClass: "product-image-dress",
-        image: "images/grey-dress.jpeg"
+        image: "images/The-Sheever-Corset-Midi-Layered-Modest-Ensemble.jpg"
     },
 
     {
@@ -24,16 +24,56 @@ const products = [
         image: "images/Obsidian-Black-Single-Breasted-Wool-Blazer-&-Tailored-Suiting.jpg"
     },
 
-    {
-         id: "silk-evening-set",
+   
+     {
+        id: "silk-evening-set",
         name: "The Céleste Hand-Beaded Organza Gown",
+        category: "evening",
+        categoryName: "Evening",
+        price: 120000,
+        imageClass: "product-image-evening",
+        image: "images/The-Céleste-Hand-Beaded-Organza-Gown.jpg"
+    },
+    
+     {
+        id: "sheever-emerald-bias-gown",
+        name: "The Sheever Emerald Bias Gown",
         category: "evening",
         categoryName: "Evening",
         price: 110000,
         imageClass: "product-image-evening",
-        image: "images/The-Céleste-Hand-Beaded-Organza-Gown.jpg"
+        image: "images/The-Sheever-Emerald-Bias-Gown.jpg"
     },
-   {
+    
+     {
+        id: "sheever-gilded-crepe-abaya",
+        name: "The Sheever Gilded Crepe Abaya",
+        category: "evening",
+        categoryName: "Evening",
+        price: 185000,
+        imageClass: "product-image-evening",
+        image: "images/The-Sheever-Gilded-Crepe-Abaya.jpg"
+    },
+    {
+        id: "sheever-corset-midi",
+        name: "The Sheever Corset Midi Dress",
+        category: "dresses",
+        categoryName: "Dresses",
+        price: 115000,
+        imageClass: "product-image-dress",
+        image: "images/The-Sheever-Duchesse-Corset-Midi.jpg"
+    },
+    {
+        id: "sheever-bronze-jacquard-kimono-set",
+        name: "The Sheever Bronze Jacquard Kimono Set",
+        category: "dresses",
+        categoryName: "Dresses",
+        price: 150000,
+        imageClass: "product-image-dress",
+        image: "images/The-Sheever-Bronze-Jacquard-Kimono-Set.jpg"
+    },
+    
+     {
         id: "valencia-gown",
         name: "The Valencia Draped Velvet Evening Gown",
         category: "evening",
@@ -43,11 +83,9 @@ const products = [
         image: "images/The-Valencia-Draped-Velvet-Evening-Gown.jpg"
     },
 
-   
-
     {
         id: "tailored-trousers",
-        name: "The Savoy & Mayfair Tailored Set",
+        name: "Ivory-Silk-Poplin-Shirt-&-Taupe Pleated-Wide-Leg Trousers",
         category: "tailoring",
         categoryName: "Tailoring",
         price: 75000,

@@ -179,7 +179,7 @@ const catalogProducts = [
             "A versatile tailored essential with a refined silhouette and considered proportions.",
         sizes: ["XS", "S", "M", "L", "XL"],
         imageClass: "product-image-trousers",
-        image: "images/Ivory-Silk-Poplin-Shirt-&-Taupe Pleated-Wide-Leg-Trousers.jpg"
+        image: "images/Ivory-Silk-Poplin-Shirt-&-Taupe-Pleated-Wide-Leg-Trousers.jpg"
     }
 ];
 

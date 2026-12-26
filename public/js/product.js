@@ -33,11 +33,19 @@ const featuredProducts = [
 
     {
         id: "tailored-trousers",
-        name: "Tailored Trousers",
+        name: "Obsidian-Black Single-Breasted Wool Blazer & Tailored Suiting",
+        category: "Tailoring",
+        price: 95000,
+        imageClass: "product-image-trousers",
+        image: "images/Obsidian-Black Single-Breasted Wool Blazer & Tailored Suiting.jpg"
+    }
+    {
+        id: "tailored-trousers",
+        name: "Ivory Silk-Poplin Shirt & Taupe Pleated Wide-Leg Trousers",
         category: "Tailoring",
         price: 75000,
         imageClass: "product-image-trousers",
-        image: "images/grey-dress.jpeg"
+        image: "images/Ivory Silk-Poplin Shirt & Taupe Pleated Wide-Leg Trousers.jpg"
     }
 ];
 

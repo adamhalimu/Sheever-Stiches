@@ -6,7 +6,7 @@
 const featuredProducts = [
     {
         id: "tailored-trousers",
-        name: "Ivory-Silk-Poplin-Shirt-&-Taupe Pleated-Wide-Leg Trousers",
+        name: "The Savoy & Mayfair Tailored Set",
         category: "tailoring",
         categoryName: "Tailoring",
         price: 75000,
@@ -201,7 +201,7 @@ const catalogProducts = [
 
     {
         id: "tailored-trousers",
-        name: "Ivory Silk-Poplin Shirt & Taupe Pleated Wide-Leg Trousers",
+        name: "The Savoy & Mayfair Tailored Set",
         category: "Tailoring",
         price: 75000,
         description:

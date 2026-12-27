@@ -5,41 +5,45 @@
 
 const featuredProducts = [
     {
-        id: "signature-dress",
-        name: "Signature Dress",
-        category: "Dresses",
-        price: 85000,
-        imageClass: "product-image-dress",
-        image: "images/grey-dress.jpeg"
+        id: "tailored-trousers",
+        name: "Ivory-Silk-Poplin-Shirt-&-Taupe Pleated-Wide-Leg Trousers",
+        category: "tailoring",
+        categoryName: "Tailoring",
+        price: 75000,
+        imageClass: "product-image-trousers",
+        image: "images/Ivory-Silk-Poplin-Shirt-&-Taupe-Pleated-Wide-Leg-Trousers.jpg"
     },
 
-    {
-        id: "classic-blazer",
-        name: "Classic Blazer",
-        category: "Tailoring",
-        price: 95000,
-        imageClass: "product-image-blazer",
-        image: "images/grey-dress.jpeg"
+   {
+        id: "sheever-gilded-crepe-abaya",
+        name: "The Sheever Gilded Crepe Abaya",
+        category: "evening",
+        categoryName: "Evening",
+        price: 185000,
+        imageClass: "product-image-evening",
+        image: "images/The-Sheever-Gilded-Crepe-Abaya.jpg"
     },
 
-    {
-        id: "silk-evening-set",
-        name: "Silk Evening Set",
-        category: "Evening",
+     {
+        id: "sheever-emerald-bias-gown",
+        name: "The Sheever Emerald Bias Gown",
+        category: "evening",
+        categoryName: "Evening",
         price: 110000,
         imageClass: "product-image-evening",
-        image: "images/grey-dress.jpeg"
+        image: "images/The-Sheever-Emerald-Bias-Gown.jpg"
     },
   
 
     {
-        id: "tailored-trousers",
-        name: "Tailored Trousers",
-        category: "Tailoring",
-        price: 75000,
-        imageClass: "product-image-trousers",
-        image: "images/grey-dress.jpeg"
-    }
+        id: "sheever-bronze-jacquard-kimono-set",
+        name: "The Sheever Bronze Jacquard Kimono Set",
+        category: "dresses",
+        categoryName: "Dresses",
+        price: 150000,
+        imageClass: "product-image-dress",
+        image: "images/The-Sheever-Bronze-Jacquard-Kimono-Set.jpg"
+    },
     
 ];
 

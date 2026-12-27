@@ -39,10 +39,16 @@ const PORT = process.env.PORT || 3000;
 // ==========================================
 
 const PRICES = {
-    "signature-dress": 85000,
+    "sheever-gilded-crepe-abaya": 185000,
+    "sheever-corset-midi": 115000,
+    "sheever-bronze-jacquard-kimono-set": 150000,
+    "valencia-gown": 160000,
+    "tailored-trousers": 75000,
+    "sheever-emerald-bias-gown": 110000,
+    "silk-evening-set": 120000,
     "classic-blazer": 95000,
-    "silk-evening-set": 110000,
-    "tailored-trousers": 75000
+    "sheever-corset-midi-layered-modest-ensemble": 135000,
+    
 };
 
 // Returns the expected amount in kobo, or null if the items are invalid

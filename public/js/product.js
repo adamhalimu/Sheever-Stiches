@@ -42,7 +42,7 @@ const featuredProducts = [
         categoryName: "Dresses",
         price: 150000,
         imageClass: "product-image-dress",
-        image: "images/Kimono-Set.jpg"
+        image: "images/Kimono-set.jpg"
     },
     
 ];
@@ -155,7 +155,7 @@ const catalogProducts = [
             "Two-piece resort set featuring a tonal botanical-weave bronze silk-jacquard kimono robe and a bias-cut ivory satin maxi slip.",
         sizes: ["XS", "S", "M", "L", "XL"],
         imageClass: "product-image-dress",
-        image: "images/Kimono-Set.jpg"
+        image: "images/Kimono-set.jpg"
     },
 
     {

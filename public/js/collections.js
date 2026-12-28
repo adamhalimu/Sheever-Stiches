@@ -70,7 +70,7 @@ const products = [
         categoryName: "Dresses",
         price: 150000,
         imageClass: "product-image-dress",
-        image: "images/Kimono-Set.jpg"
+        image: "images/Kimono-set.jpg"
     },
     
      {

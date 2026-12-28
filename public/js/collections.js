@@ -70,7 +70,7 @@ const products = [
         categoryName: "Dresses",
         price: 150000,
         imageClass: "product-image-dress",
-        image: "images/The-Sheever-Bronze-Jacquard-Kimono-Set.jpg"
+        image: "images/Kimono-Set.jpg"
     },
     
      {
